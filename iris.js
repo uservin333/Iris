@@ -2,7 +2,7 @@
 // author:  ivon;3
 // desc:    bossfight
 // site:    ivon3.itch.io/drv-iris
-// license: -
+// license: PolyForm Noncommercial License 1.0.0
 // version: 1.945
 // script:  js
 
